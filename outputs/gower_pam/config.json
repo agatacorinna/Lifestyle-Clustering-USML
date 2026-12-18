@@ -1,0 +1,22 @@
+{
+  "model": "Gower-PAM",
+  "features": [
+    "FCVC",
+    "NCP",
+    "CH2O",
+    "FAF",
+    "TUE",
+    "CAEC",
+    "CALC",
+    "FAVC",
+    "MTRANS"
+  ],
+  "k": 2,
+  "silhouette_own": 0.31676061652830406,
+  "mean_ARI": 0.9860201018509678,
+  "min_ARI": 0.9483555511017452,
+  "names": {
+    "1": "Public Transit-Oriented Lifestyle",
+    "2": "Car-Oriented Lifestyle"
+  }
+}

@@ -1,0 +1,9 @@
+numpy
+pandas
+matplotlib
+seaborn
+scipy
+scikit-learn
+joblib
+kmodes==0.12.2
+jupyter

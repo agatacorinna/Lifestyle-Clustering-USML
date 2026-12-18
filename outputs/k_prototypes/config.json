@@ -1,0 +1,27 @@
+{
+  "model": "K-Prototypes",
+  "features": [
+    "FCVC",
+    "NCP",
+    "CH2O",
+    "FAF",
+    "TUE",
+    "CAEC",
+    "CALC",
+    "FAVC",
+    "MTRANS"
+  ],
+  "k": 3,
+  "gamma": 11.0,
+  "n_init": 5,
+  "silhouette_own": 0.4270798383769946,
+  "mean_ARI": 0.9943860741107822,
+  "min_ARI": 0.9914126559924656,
+  "seed_mean": 0.8808453120194015,
+  "seed_min": 0.407654664634166,
+  "names": {
+    "1": "Infrequent High-Calorie Food Consumption",
+    "2": "Car-Oriented, Frequent High-Calorie Food Consumption",
+    "3": "Public Transit-Oriented, Frequent High-Calorie Food Consumption"
+  }
+}
