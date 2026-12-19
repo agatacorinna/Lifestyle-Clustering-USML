@@ -18,19 +18,19 @@ Hasil segmentasi dapat menjadi informasi awal untuk menyusun edukasi gizi dan ga
 | Shafa Agnia Ramadhani | 5052241029 | Implementasi K-Prototypes, tuning jumlah cluster dan gamma, evaluasi stabilitas, uji sensitivitas fitur, serta profiling dan interpretasi cluster K-Prototypes. |
 | Agata Corinna Aulia Widyawati | 5052241036 | Implementasi Gower Distance dan PAM, tuning jumlah cluster, evaluasi stabilitas, uji sensitivitas fitur, serta profiling dan interpretasi cluster Gower-PAM. |
 
-Perbandingan kedua algoritma, pemilihan representasi akhir, interpretasi, dan rekomendasi merupakan bagian finalisasi kelompok.
+Dikerjakan bersama: perbandingan kedua algoritma, pemilihan representasi akhir, interpretasi, dan rekomendasi.
 
 ## 3. Sumber data
 
-- **Dataset:** [Estimation of Obesity Levels Based on Eating Habits and Physical Condition](https://archive.ics.uci.edu/dataset/544/estimation)
-- **Penyedia:** UCI Machine Learning Repository (2019).
-- **Pembuat:** Fabio Mendoza Palechor dan Alexis De la Hoz Manotas.
-- **DOI dataset:** [10.24432/C5H31Z](https://doi.org/10.24432/C5H31Z)
+- **Sumber data yang digunakan:** [Obesity Levels](https://www.kaggle.com/datasets/fatemehmehrparvar/obesity-levels/data) di Kaggle (pengguna *fatemehmehrparvar*), diakses 19 Desember 2026.
+- **Sumber asli dataset:** [Estimation of Obesity Levels Based on Eating Habits and Physical Condition](https://archive.ics.uci.edu/dataset/544/estimation), UCI Machine Learning Repository (2019). Dataset pada Kaggle memiliki jumlah record dan atribut yang sama dengan dataset asli ini (2.111 record dan 17 atribut).
+- **Pembuat dataset asli:** Fabio Mendoza Palechor dan Alexis De la Hoz Manotas.
+- **DOI dataset asli:** [10.24432/C5H31Z](https://doi.org/10.24432/C5H31Z)
 - **Artikel dataset:** [Palechor & De la Hoz Manotas (2019), *Data in Brief*, 25, 104344](https://doi.org/10.1016/j.dib.2019.104344).
-- **Lisensi dataset:** Creative Commons Attribution 4.0 International (CC BY 4.0).
-- **File data asli:** [ObesityDataSet_raw_and_data_sinthetic.csv](./data/raw/ObesityDataSet_raw_and_data_sinthetic.csv).
+- **Lisensi dataset asli (UCI):** Creative Commons Attribution 4.0 International (CC BY 4.0).
+- **File data mentah:** [ObesityDataSet_raw_and_data_sinthetic.csv](./data/raw/ObesityDataSet_raw_and_data_sinthetic.csv).
 
-Dataset berisi 2.111 record dan 17 kolom (16 fitur dan satu label) dari data terkait individu di Meksiko, Peru, dan Kolombia. Sekitar 23% record berasal dari survei langsung, sedangkan 77% dihasilkan secara sintetis dengan SMOTE. Setelah 24 baris duplikat penuh dihapus, terdapat 2.087 record yang digunakan dalam eksperimen utama. Karena mayoritas data sintetis, hasil clustering tidak dapat digeneralisasi sebagai prevalensi populasi nyata atau digunakan untuk menyimpulkan hubungan sebab-akibat.
+Dataset berisi 2.111 record dan 17 kolom (16 fitur dan satu label) dari data terkait individu di Meksiko, Peru, dan Kolombia. Menurut artikel dataset asli (Palechor & De la Hoz Manotas, 2019), sekitar 23% record berasal dari survei langsung, sedangkan 77% dihasilkan secara sintetis dengan SMOTE (*Synthetic Minority Over-sampling Technique*). Setelah 24 baris duplikat penuh dihapus, terdapat 2.087 record yang digunakan dalam eksperimen utama.
 
 ## 4. Metodologi
 
@@ -66,8 +66,6 @@ SMOKE dan SCC dipindahkan ke profiling karena distribusinya sangat timpang serta
 
 ## 5. Struktur folder dan tautan notebook
 
-Semua tautan berikut menggunakan jalur relatif agar tetap berfungsi ketika folder diunggah ke repositori GitHub.
-
 | Notebook | Isi |
 |---|---|
 | [Obesity_Data_Understanding_Preprocessing.ipynb](./Obesity_Data_Understanding_Preprocessing.ipynb) | Data Understanding, EDA, cleaning dan preprocessing (baseline 11 fitur). |
@@ -101,8 +99,6 @@ Lifestyle_Clustering_USML/
     └── comparison/
 ```
 
-Tidak ada ZIP data di dalam repositori. Folder `data/processed/` berisi hasil preprocessing baseline 11 fitur; kedua notebook model otomatis memilih sembilan fitur final (tanpa SMOKE dan SCC). Data untuk profiling tetap dipertahankan.
-
 ### Data yang tersedia
 
 - [Data mentah](data/raw/ObesityDataSet_raw_and_data_sinthetic.csv)
@@ -113,8 +109,6 @@ Tidak ada ZIP data di dalam repositori. Folder `data/processed/` berisi hasil pr
 - [Metadata preprocessing](data/processed/preprocessing_metadata.json)
 
 ### Hasil analisis (tanpa perlu menjalankan notebook)
-
-Semua hasil final sudah disimpan dalam folder `outputs/`. Klik tautan CSV untuk membaca tabel langsung melalui GitHub.
 
 | Hasil | Gower-PAM | K-Prototypes |
 |---|---|---|
@@ -176,8 +170,18 @@ Kedua metode menggunakan 9 fitur serta 2.087 record yang sama.
 
 K-Prototypes direkomendasikan untuk tujuan segmentasi proyek ini karena kualitas pemisahannya sedikit lebih tinggi pada kedua ruang jarak yang sama, stabilitas subsampling yang baik, dan menghasilkan kelompok tambahan yang membedakan kebiasaan konsumsi makanan tinggi kalori. Gower-PAM tetap merupakan alternatif yang stabil dan lebih sederhana. K-Prototypes masih sensitif terhadap inisialisasi (ARI seed terendah 0,4077), sehingga keunggulan tersebut bukan klaim superioritas universal atau bukti statistik kausal.
 
-## 8. Deklarasi penggunaan AI
+## 8. Keterbatasan Penelitian
+
+1. **Komposisi Data:** Sekitar 77% data merupakan data sintetis, sedangkan sekitar 23% berasal dari responden melalui platform web.
+2. **Cakupan Populasi:** Dataset mencakup individu dari Meksiko, Peru, dan Kolombia sehingga hasilnya tidak dapat langsung digeneralisasi ke seluruh populasi.
+3. **Karakteristik Cluster:** Hasil pengelompokan menggambarkan kemiripan pola gaya hidup dalam dataset, bukan hubungan sebab-akibat atau diagnosis kesehatan.
+4. **Stabilitas Model:** K-Prototypes menunjukkan sensitivitas terhadap inisialisasi (*random seed*), sehingga hasil pengelompokan perlu diinterpretasikan secara hati-hati.
+
+## 9. Deklarasi penggunaan AI
 
 Kelompok menggunakan ChatGPT sebagai alat bantu dalam memahami dataset dan metode clustering, menyusun serta merevisi kode Python, menelusuri kesalahan, menjalankan dan membandingkan eksperimen, menginterpretasikan profil cluster, dan menyusun dokumentasi proyek, termasuk README ini.
 
 Bantuan AI juga digunakan untuk finalisasi notebook Gower-PAM, K-Prototypes, dan perbandingan model sembilan fitur. Nilai evaluasi dan karakteristik cluster berasal dari hasil komputasi terhadap dataset, bukan angka yang dibuat tanpa pengujian. Anggota kelompok bertanggung jawab atas pemeriksaan ulang kode dan output, pemahaman metode, interpretasi, serta keputusan dan laporan akhir sesuai ketentuan penggunaan AI pada mata kuliah.
+
+## 10. Sumber
+- World Health Organization. (2026, October 7). Obesity and overweight. https://www.who.int/news-room/fact-sheets/detail/obesity-and-overweight 
