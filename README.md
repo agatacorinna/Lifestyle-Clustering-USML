@@ -175,3 +175,6 @@ K-Prototypes direkomendasikan untuk tujuan segmentasi proyek ini karena kualitas
 Kelompok menggunakan ChatGPT sebagai alat bantu dalam memahami dataset dan metode clustering, menyusun serta merevisi kode Python, menelusuri kesalahan, menjalankan dan membandingkan eksperimen, menginterpretasikan profil cluster, dan menyusun dokumentasi proyek, termasuk README ini.
 
 Bantuan AI juga digunakan untuk finalisasi notebook Gower-PAM, K-Prototypes, dan perbandingan model sembilan fitur. Nilai evaluasi dan karakteristik cluster berasal dari hasil komputasi terhadap dataset, bukan angka yang dibuat tanpa pengujian. Anggota kelompok bertanggung jawab atas pemeriksaan ulang kode dan output, pemahaman metode, interpretasi, serta keputusan dan laporan akhir sesuai ketentuan penggunaan AI pada mata kuliah.
+
+## 9. Sumber
+- World Health Organization. (2026, October 7). Obesity and overweight. https://www.who.int/news-room/fact-sheets/detail/obesity-and-overweight 
