@@ -170,11 +170,18 @@ Kedua metode menggunakan 9 fitur serta 2.087 record yang sama.
 
 K-Prototypes direkomendasikan untuk tujuan segmentasi proyek ini karena kualitas pemisahannya sedikit lebih tinggi pada kedua ruang jarak yang sama, stabilitas subsampling yang baik, dan menghasilkan kelompok tambahan yang membedakan kebiasaan konsumsi makanan tinggi kalori. Gower-PAM tetap merupakan alternatif yang stabil dan lebih sederhana. K-Prototypes masih sensitif terhadap inisialisasi (ARI seed terendah 0,4077), sehingga keunggulan tersebut bukan klaim superioritas universal atau bukti statistik kausal.
 
-## 8. Deklarasi penggunaan AI
+## 8. Keterbatasan Penelitian
+
+1. **Komposisi Data:** Sekitar 77% data merupakan data sintetis, sedangkan sekitar 23% berasal dari responden melalui platform web.
+2. **Cakupan Populasi:** Dataset mencakup individu dari Meksiko, Peru, dan Kolombia sehingga hasilnya tidak dapat langsung digeneralisasi ke seluruh populasi.
+3. **Karakteristik Cluster:** Hasil pengelompokan menggambarkan kemiripan pola gaya hidup dalam dataset, bukan hubungan sebab-akibat atau diagnosis kesehatan.
+4. **Stabilitas Model:** K-Prototypes menunjukkan sensitivitas terhadap inisialisasi (*random seed*), sehingga hasil pengelompokan perlu diinterpretasikan secara hati-hati.
+
+## 9. Deklarasi penggunaan AI
 
 Kelompok menggunakan ChatGPT sebagai alat bantu dalam memahami dataset dan metode clustering, menyusun serta merevisi kode Python, menelusuri kesalahan, menjalankan dan membandingkan eksperimen, menginterpretasikan profil cluster, dan menyusun dokumentasi proyek, termasuk README ini.
 
 Bantuan AI juga digunakan untuk finalisasi notebook Gower-PAM, K-Prototypes, dan perbandingan model sembilan fitur. Nilai evaluasi dan karakteristik cluster berasal dari hasil komputasi terhadap dataset, bukan angka yang dibuat tanpa pengujian. Anggota kelompok bertanggung jawab atas pemeriksaan ulang kode dan output, pemahaman metode, interpretasi, serta keputusan dan laporan akhir sesuai ketentuan penggunaan AI pada mata kuliah.
 
-## 9. Sumber
+## 10. Sumber
 - World Health Organization. (2026, October 7). Obesity and overweight. https://www.who.int/news-room/fact-sheets/detail/obesity-and-overweight 
