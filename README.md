@@ -22,15 +22,15 @@ Dikerjakan bersama: perbandingan kedua algoritma, pemilihan representasi akhir, 
 
 ## 3. Sumber data
 
-- **Dataset:** [Estimation of Obesity Levels Based on Eating Habits and Physical Condition](https://archive.ics.uci.edu/dataset/544/estimation)
-- **Penyedia:** UCI Machine Learning Repository (2019).
-- **Pembuat:** Fabio Mendoza Palechor dan Alexis De la Hoz Manotas.
-- **DOI dataset:** [10.24432/C5H31Z](https://doi.org/10.24432/C5H31Z)
+- **Sumber data yang digunakan:** [Obesity Levels](https://www.kaggle.com/datasets/fatemehmehrparvar/obesity-levels/data) di Kaggle (pengguna *fatemehmehrparvar*), diakses 19 Desember 2026.
+- **Sumber asli dataset:** [Estimation of Obesity Levels Based on Eating Habits and Physical Condition](https://archive.ics.uci.edu/dataset/544/estimation), UCI Machine Learning Repository (2019). Dataset pada Kaggle memiliki jumlah record dan atribut yang sama dengan dataset asli ini (2.111 record dan 17 atribut).
+- **Pembuat dataset asli:** Fabio Mendoza Palechor dan Alexis De la Hoz Manotas.
+- **DOI dataset asli:** [10.24432/C5H31Z](https://doi.org/10.24432/C5H31Z)
 - **Artikel dataset:** [Palechor & De la Hoz Manotas (2019), *Data in Brief*, 25, 104344](https://doi.org/10.1016/j.dib.2019.104344).
-- **Lisensi dataset:** Creative Commons Attribution 4.0 International (CC BY 4.0).
-- **File data asli:** [ObesityDataSet_raw_and_data_sinthetic.csv](./data/raw/ObesityDataSet_raw_and_data_sinthetic.csv).
+- **Lisensi dataset asli (UCI):** Creative Commons Attribution 4.0 International (CC BY 4.0).
+- **File data mentah:** [ObesityDataSet_raw_and_data_sinthetic.csv](./data/raw/ObesityDataSet_raw_and_data_sinthetic.csv).
 
-Dataset berisi 2.111 record dan 17 kolom (16 fitur dan satu label) dari data terkait individu di Meksiko, Peru, dan Kolombia. Setelah 24 baris duplikat penuh dihapus, terdapat 2.087 record yang digunakan dalam eksperimen utama. 
+Dataset berisi 2.111 record dan 17 kolom (16 fitur dan satu label) dari data terkait individu di Meksiko, Peru, dan Kolombia. Menurut artikel dataset asli (Palechor & De la Hoz Manotas, 2019), sekitar 23% record berasal dari survei langsung, sedangkan 77% dihasilkan secara sintetis dengan SMOTE (*Synthetic Minority Over-sampling Technique*). Setelah 24 baris duplikat penuh dihapus, terdapat 2.087 record yang digunakan dalam eksperimen utama.
 
 ## 4. Metodologi
 
