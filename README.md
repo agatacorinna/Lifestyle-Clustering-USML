@@ -18,7 +18,7 @@ Hasil segmentasi dapat menjadi informasi awal untuk menyusun edukasi gizi dan ga
 | Shafa Agnia Ramadhani | 5052241029 | Implementasi K-Prototypes, tuning jumlah cluster dan gamma, evaluasi stabilitas, uji sensitivitas fitur, serta profiling dan interpretasi cluster K-Prototypes. |
 | Agata Corinna Aulia Widyawati | 5052241036 | Implementasi Gower Distance dan PAM, tuning jumlah cluster, evaluasi stabilitas, uji sensitivitas fitur, serta profiling dan interpretasi cluster Gower-PAM. |
 
-Perbandingan kedua algoritma, pemilihan representasi akhir, interpretasi, dan rekomendasi merupakan bagian finalisasi kelompok.
+Dikerjakan bersama: perbandingan kedua algoritma, pemilihan representasi akhir, interpretasi, dan rekomendasi.
 
 ## 3. Sumber data
 
@@ -30,7 +30,7 @@ Perbandingan kedua algoritma, pemilihan representasi akhir, interpretasi, dan re
 - **Lisensi dataset:** Creative Commons Attribution 4.0 International (CC BY 4.0).
 - **File data asli:** [ObesityDataSet_raw_and_data_sinthetic.csv](./data/raw/ObesityDataSet_raw_and_data_sinthetic.csv).
 
-Dataset berisi 2.111 record dan 17 kolom (16 fitur dan satu label) dari data terkait individu di Meksiko, Peru, dan Kolombia. Sekitar 23% record berasal dari survei langsung, sedangkan 77% dihasilkan secara sintetis dengan SMOTE. Setelah 24 baris duplikat penuh dihapus, terdapat 2.087 record yang digunakan dalam eksperimen utama. Karena mayoritas data sintetis, hasil clustering tidak dapat digeneralisasi sebagai prevalensi populasi nyata atau digunakan untuk menyimpulkan hubungan sebab-akibat.
+Dataset berisi 2.111 record dan 17 kolom (16 fitur dan satu label) dari data terkait individu di Meksiko, Peru, dan Kolombia. Setelah 24 baris duplikat penuh dihapus, terdapat 2.087 record yang digunakan dalam eksperimen utama. 
 
 ## 4. Metodologi
 
@@ -66,8 +66,6 @@ SMOKE dan SCC dipindahkan ke profiling karena distribusinya sangat timpang serta
 
 ## 5. Struktur folder dan tautan notebook
 
-Semua tautan berikut menggunakan jalur relatif agar tetap berfungsi ketika folder diunggah ke repositori GitHub.
-
 | Notebook | Isi |
 |---|---|
 | [Obesity_Data_Understanding_Preprocessing.ipynb](./Obesity_Data_Understanding_Preprocessing.ipynb) | Data Understanding, EDA, cleaning dan preprocessing (baseline 11 fitur). |
@@ -101,8 +99,6 @@ Lifestyle_Clustering_USML/
     └── comparison/
 ```
 
-Tidak ada ZIP data di dalam repositori. Folder `data/processed/` berisi hasil preprocessing baseline 11 fitur; kedua notebook model otomatis memilih sembilan fitur final (tanpa SMOKE dan SCC). Data untuk profiling tetap dipertahankan.
-
 ### Data yang tersedia
 
 - [Data mentah](data/raw/ObesityDataSet_raw_and_data_sinthetic.csv)
@@ -113,8 +109,6 @@ Tidak ada ZIP data di dalam repositori. Folder `data/processed/` berisi hasil pr
 - [Metadata preprocessing](data/processed/preprocessing_metadata.json)
 
 ### Hasil analisis (tanpa perlu menjalankan notebook)
-
-Semua hasil final sudah disimpan dalam folder `outputs/`. Klik tautan CSV untuk membaca tabel langsung melalui GitHub.
 
 | Hasil | Gower-PAM | K-Prototypes |
 |---|---|---|
